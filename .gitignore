@@ -22,7 +22,6 @@ data/processed/
 
 # Model files
 models/*.pkl
-models/*.joblib
 
 # Temporary files
 *.log
